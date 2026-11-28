@@ -1,0 +1,2 @@
+- [ ] Apply bright futuristic theme across public pages and admin, preserving workflows.
+- [ ] Verify desktop/mobile rendering and current build status.
