@@ -38,7 +38,7 @@ const Hero = ({ videoUrl }: HeroProps) => {
       </motion.div>
 
       {/* Content */}
-      <motion.div style={{ opacity }} className="relative z-10 flex h-full items-end pb-20 md:items-center md:pb-0">
+      <motion.div style={{ opacity }} className="relative z-10 flex h-full items-end pb-20 text-hero md:items-center md:pb-0">
         <div className="container mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -57,7 +57,7 @@ const Hero = ({ videoUrl }: HeroProps) => {
               <span className="text-gradient-primary">AGAFAY DESERT</span>
             </h1>
 
-            <p className="mt-6 max-w-xl text-lg text-muted-foreground md:text-xl">
+            <p className="mt-6 max-w-xl text-lg text-hero-muted md:text-xl">
               Marrakech's premier quad experience. Roar across stone-desert
               dunes, palm groves and Atlas foothills with expert local guides.
             </p>
@@ -79,7 +79,7 @@ const Hero = ({ videoUrl }: HeroProps) => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-xs uppercase tracking-[0.3em] text-muted-foreground"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-xs uppercase tracking-[0.3em] text-hero-muted"
       >
         Scroll · Discover
       </motion.div>

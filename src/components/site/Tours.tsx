@@ -25,9 +25,9 @@ const imgFor = (url: string | null) => {
 };
 
 const difficultyColor: Record<string, string> = {
-  easy: "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
-  moderate: "bg-amber-500/15 text-amber-400 border-amber-500/30",
-  extreme: "bg-primary/15 text-primary border-primary/40",
+  easy: "bg-secondary text-secondary-foreground border-border",
+  moderate: "bg-accent/10 text-accent border-accent/25",
+  extreme: "bg-primary/10 text-primary border-primary/25",
 };
 
 const Tours = ({ videoUrl }: { videoUrl?: string | null }) => {

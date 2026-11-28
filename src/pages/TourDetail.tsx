@@ -46,14 +46,14 @@ const TourDetail = () => {
         <img src={tour.image_url || sunset} alt={tour.name} className="absolute inset-0 h-full w-full object-cover" />
         <div className="absolute inset-0 bg-gradient-hero" />
         <div className="container relative z-10 mx-auto flex min-h-[70vh] items-end pb-16">
-          <div className="max-w-4xl">
+          <div className="max-w-4xl text-hero">
             <Button variant="outlineGlow" size="sm" asChild><Link to="/"><ArrowLeft /> Back</Link></Button>
             <div className="mt-8 flex flex-wrap gap-3">
               {tour.categories?.name && <Badge className="border-primary/40 bg-primary/15 text-primary">{tour.categories.name}</Badge>}
               <Badge variant="secondary">{tour.difficulty}</Badge>
             </div>
             <h1 className="mt-5 font-display text-6xl leading-none md:text-8xl">{tour.name}</h1>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground">{tour.description}</p>
+            <p className="mt-6 max-w-2xl text-lg text-hero-muted">{tour.description}</p>
             <Button variant="hero" size="xl" className="mt-8" onClick={book}>Book this ride <ArrowRight /></Button>
           </div>
         </div>
